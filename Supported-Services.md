@@ -33,7 +33,7 @@
 | Storage Gateway
 | Support
 
-
+### SQS
 | **SQS** |   |
 |:--------|---|
 | AddPermission | :white_check_mark: |
