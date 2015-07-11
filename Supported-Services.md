@@ -1,5 +1,5 @@
-| Amazon Service | Support |
-|----------------|---------|
+| Amazon Service | Status |
+|----------------|:------:|
 | Auto Scaling
 | CloudFormation
 | CloudFront
@@ -34,7 +34,22 @@
 | Support
 
 ### SQS
-| **SQS** |   |
-|:--------|---|
+| Action | Status |
+|--------|:------:|
 | AddPermission | :white_check_mark: |
-| DeleteMessage |
+| ChangeMessageVisibility
+| ChangeMessageVisibilityBatch
+| CreateQueue | :white_check_mark: |
+| DeleteMessage
+| DeleteMessageBatch
+| DeleteQueue
+| GetQueueAttributes
+| GetQueueUrl
+| ListDeadLetterSourceQueues
+| ListQueues
+| PurgeQueue
+| ReceiveMessage
+| RemovePermission
+| SendMessage
+| SendMessageBatch
+| SetQueueAttributes
