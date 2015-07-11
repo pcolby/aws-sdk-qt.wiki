@@ -1,11 +1,11 @@
 There a some limited alternatives for using AWS with C/C++.
 
-|               |[aws_dynamo]      |[libaws(1)]       |[LibAWS(2)]       |[libs3]           |[libqtaws]|
-| ------------- |:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|
+|          |[aws_dynamo]      |[libaws(1)]       |[LibAWS(2)]       |[libs3]           |[libqtaws]        |
+| -------- |:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|
 |[DynamoDB]|:white_check_mark:|:x:               |:x:               |:x:               |:x:               |
 |[S3]      |:x:               |:white_check_mark:|:x:               |:white_check_mark:|:x:               |
 |[SimpleDB]|:x:               |:white_check_mark:|:x:               |:x:               |:x:               |
-|[SQS]     |:x:               |:white_check_mark:|:white_check_mark:|:x:               |:soon:               |
+|[SQS]     |:x:               |:white_check_mark:|:white_check_mark:|:x:               |:soon:            |
 
 [DynamoDB]:   http://aws.amazon.com/dynamodb/
 [aws_dynamo]: https://github.com/devicescape/aws_dynamo
