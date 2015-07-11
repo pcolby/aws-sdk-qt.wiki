@@ -27,7 +27,7 @@
 | SimpleDB
 | Simple Email Service
 | Simple Notification Service
-| [Simple Queue Service](#SQS) | In progress |
+| [Simple Queue Service](#sqs) | In progress |
 | Simple Storage Service
 | Simple Workflow Service
 | Storage Gateway
