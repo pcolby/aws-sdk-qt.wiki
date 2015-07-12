@@ -37,19 +37,19 @@
 | Action | Status |
 |--------|:------:|
 | AddPermission | :white_check_mark: |
-| ChangeMessageVisibility | In progress |
+| ChangeMessageVisibility | :white_check_mark: |
 | ChangeMessageVisibilityBatch
 | CreateQueue | :white_check_mark: |
-| DeleteMessage | In progress |
+| DeleteMessage | :white_check_mark: |
 | DeleteMessageBatch
-| DeleteQueue | In progress |
+| DeleteQueue | :white_check_mark: |
 | GetQueueAttributes
 | GetQueueUrl
 | ListDeadLetterSourceQueues
 | ListQueues
-| PurgeQueue | In progress |
+| PurgeQueue | :white_check_mark: |
 | ReceiveMessage
-| RemovePermission | In progress |
+| RemovePermission | :white_check_mark: |
 | SendMessage
 | SendMessageBatch
-| SetQueueAttributes | In progress |
+| SetQueueAttributes | :white_check_mark: |
