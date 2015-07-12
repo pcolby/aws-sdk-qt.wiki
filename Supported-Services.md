@@ -52,4 +52,4 @@
 | RemovePermission | In progress |
 | SendMessage
 | SendMessageBatch
-| SetQueueAttributes
+| SetQueueAttributes | In progress |
