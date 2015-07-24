@@ -52,4 +52,4 @@
 | RemovePermission | :white_check_mark: |
 | SendMessage
 | SendMessageBatch
-| SetQueueAttributes | :white_check_mark: |
+| SetQueueAttributes | In progress (Response done) |
