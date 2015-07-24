@@ -44,9 +44,9 @@
 | DeleteMessageBatch
 | DeleteQueue | :white_check_mark: |
 | GetQueueAttributes
-| GetQueueUrl | In progress |
-| ListDeadLetterSourceQueues | In progress |
-| ListQueues | In progress |
+| GetQueueUrl | In progress (Request done) |
+| ListDeadLetterSourceQueues | In progress (Request done) |
+| ListQueues | In progress (Request done) |
 | PurgeQueue | :white_check_mark: |
 | ReceiveMessage
 | RemovePermission | :white_check_mark: |
