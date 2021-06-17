@@ -2,7 +2,7 @@ API descriptions used by [Official SDKs](https://aws.amazon.com/getting-started/
 
 * C++: [aws-sdk-cpp/code-generation/api-descriptions](https://github.com/aws/aws-sdk-cpp/tree/master/code-generation/api-descriptions) JSON
 * Go: [aws-sdk-go/models/api](https://github.com/aws/aws-sdk-go/tree/master/models/apis) JSON
-* Java: aws-sdk-java-2/services/\*/src/main/resources/codegen-resources [eg XRay](https://github.com/aws/aws-sdk-java-v2/tree/master/services/xray/src/main/resources/codegen-resources) JSON
+* Java: [aws-sdk-java-2/services](https://github.com/aws/aws-sdk-java-v2/tree/master/services)/*/src/main/resources/codegen-resources JSON
 * JavaScript: [aws-sdk-js/apis](https://github.com/aws/aws-sdk-js/tree/master/apis) JSON
 * .NET: [aws-sdk-net/generator/ServiceModels](https://github.com/aws/aws-sdk-net/tree/master/generator/ServiceModels) JSON
 * PHP: [aws-sdk-php/src/data](https://github.com/aws/aws-sdk-php/tree/master/src/data) JSON
