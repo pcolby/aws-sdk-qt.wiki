@@ -1,12 +1,14 @@
 API descriptions used by [Official SDKs](https://aws.amazon.com/getting-started/tools-sdks/).
 
-* C++: [aws-sdk-cpp/code-generation/api-descriptions](https://github.com/aws/aws-sdk-cpp/tree/main/code-generation/api-descriptions) JSON
-* Go: [aws-sdk-go/models/api](https://github.com/aws/aws-sdk-go/tree/main/models/apis) JSON
-* Go: [aws-sdk-go-v2/codegen/sdk-codegen/aws-models](https://github.com/aws/aws-sdk-go-v2/tree/main/codegen/sdk-codegen/aws-models) JSON
-* Java: [aws-sdk-java-2/services](https://github.com/aws/aws-sdk-java-v2/tree/main/services)/*/src/main/resources/codegen-resources JSON
-* JavaScript: [aws-sdk-js/apis](https://github.com/aws/aws-sdk-js/tree/main/apis) JSON
-* JavaScript: [aws-sdk-js-v3/codegen/sdk-codegen/aws-models](https://github.com/aws/aws-sdk-js-v3/tree/main/codegen/sdk-codegen/aws-models) JSON
-* .NET: [aws-sdk-net/generator/ServiceModels](https://github.com/aws/aws-sdk-net/tree/master/generator/ServiceModels) JSON
-* PHP: [aws-sdk-php/src/data](https://github.com/aws/aws-sdk-php/tree/main/src/data) JSON
-* Python: [botocore/data](https://github.com/boto/botocore/tree/develop/botocore/data) JSON
-* Ruby: [aws-sdk-ruby/apis](https://github.com/aws/aws-sdk-ruby/tree/main/apis) JSON
+| SDK | Format |
+|-----|--------|
+| [C++](https://github.com/aws/aws-sdk-cpp/) | [legacy](https://github.com/aws/aws-sdk-cpp/tree/main/code-generation/api-descriptions) |
+| [Go](https://github.com/aws/aws-sdk-go/) | [legacy](https://github.com/aws/aws-sdk-go/tree/main/models/apis) |
+| [Go v2](https://github.com/aws/aws-sdk-go-v2) | [Smithy](https://github.com/aws/aws-sdk-go-v2/tree/main/codegen/sdk-codegen/aws-models) |
+| [Java v2](https://github.com/aws/aws-sdk-java-v2/) | [legacy](https://github.com/aws/aws-sdk-java-v2/tree/main/services) |
+| [JS](https://github.com/aws/aws-sdk-js/) | [legacy](https://github.com/aws/aws-sdk-js/tree/main/apis) |
+| [JS v3](https://github.com/aws/aws-sdk-js-v3/) | [Smithy](https://github.com/aws/aws-sdk-js-v3/tree/main/codegen/sdk-codegen/aws-models) |
+| [.NET](https://github.com/aws/aws-sdk-net/) | [legacy](https://github.com/aws/aws-sdk-net/tree/master/generator/ServiceModels) |
+| [PHP](https://github.com/aws/aws-sdk-php/) | [legacy](https://github.com/aws/aws-sdk-php/tree/main/src/data) |
+| [Python](https://github.com/boto/botocore/) | [legacy](https://github.com/boto/botocore/tree/develop/botocore/data) |
+| [Ruby](https://github.com/aws/aws-sdk-ruby/tree/main/apis) | [legacy](https://github.com/aws/aws-sdk-ruby/tree/main/apis) |
